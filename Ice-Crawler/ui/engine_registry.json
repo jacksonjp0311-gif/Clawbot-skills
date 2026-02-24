@@ -1,0 +1,11 @@
+﻿{
+    "ui_reads_only":  [
+                          "state/runs/\u003clatest\u003e/ui_events.jsonl",
+                          "state/runs/\u003clatest\u003e/ai_handoff_path.txt",
+                          "state/runs/\u003clatest\u003e/ai_handoff/root_seal.txt"
+                      ],
+    "ui_entrypoint":  "ui/ice_ui.py",
+    "ui_never_runs_git":  true,
+    "v":  "4.2U",
+    "ts":  "2026-02-03T11:08:30Z"
+}
