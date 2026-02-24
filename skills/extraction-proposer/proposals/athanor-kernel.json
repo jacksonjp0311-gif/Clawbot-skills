@@ -1,0 +1,39 @@
+{
+  "ts": "2026-02-24T16:48:20Z",
+  "skill_name": "athanor-kernel",
+  "description": "Multi-agent proposer/selector/verifier pipeline that can be turned into a reusable swarm skill.",
+  "source_repo": "https://github.com/jacksonjp0311-gif/Athanor",
+  "run_dir": "C:\\Users\\jacks\\OneDrive\\Desktop\\Ice-Crawler\\state\\runs\\run_20260224_164818",
+  "manifest": "C:\\Users\\jacks\\OneDrive\\Desktop\\Ice-Crawler\\state\\runs\\run_20260224_164818\\artifact_manifest.json",
+  "notable_files": [
+    "src/athanor/agents/AGENTS.md",
+    "src/athanor/agents/README.md",
+    "src/athanor/agents/__init__.py",
+    "src/athanor/agents/archivist_agent.py",
+    "src/athanor/agents/base.py",
+    "src/athanor/agents/proposer_agent.py",
+    "src/athanor/agents/selector_agent.py",
+    "src/athanor/agents/telemetry_agent.py",
+    "src/athanor/agents/verifier_agent.py"
+  ],
+  "summary_path": "C:\\Users\\jacks\\OneDrive\\Desktop\\CLAWBOT\\skills\\ice-crawler-harvester\\extractions\\https-github-com-jacksonjp0311-gif-athanor\\SUMMARY.md",
+  "proposed_skill_structure": {
+    "SKILL.md": [
+      "agent roles",
+      "spawn order",
+      "inputs/outputs"
+    ],
+    "references/agents.md": [
+      "archivist",
+      "selector",
+      "verifier"
+    ],
+    "scripts/demo.py": "optional driver"
+  },
+  "next_actions": [
+    "Review SUMMARY.md",
+    "Confirm description/notable files",
+    "Decide whether to build skill"
+  ],
+  "files": 62
+}

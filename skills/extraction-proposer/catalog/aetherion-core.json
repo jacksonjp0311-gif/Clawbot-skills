@@ -1,0 +1,34 @@
+{
+  "ts": "2026-02-24T16:58:25Z",
+  "skill_name": "aetherion-core",
+  "description": "Multi-agent proposer/selector/verifier pipeline that can be turned into a reusable swarm skill.",
+  "source_repo": "C:\\Users\\jacks\\OneDrive\\Desktop\\Aetherion",
+  "run_dir": "C:\\Users\\jacks\\OneDrive\\Desktop\\Ice-Crawler\\state\\runs\\run_20260224_165824",
+  "manifest": "C:\\Users\\jacks\\OneDrive\\Desktop\\Ice-Crawler\\state\\runs\\run_20260224_165824\\artifact_manifest.json",
+  "notable_files": [
+    "agents/scraper_agent.py"
+  ],
+  "summary_path": "C:\\Users\\jacks\\OneDrive\\Desktop\\CLAWBOT\\skills\\ice-crawler-harvester\\extractions\\c-users-jacks-onedrive-desktop-aetherion\\SUMMARY.md",
+  "proposed_skill_structure": {
+    "SKILL.md": [
+      "agent roles",
+      "spawn order",
+      "inputs/outputs"
+    ],
+    "references/agents.md": [
+      "archivist",
+      "selector",
+      "verifier"
+    ],
+    "scripts/demo.py": "optional driver"
+  },
+  "next_actions": [
+    "Review SUMMARY.md",
+    "Confirm description/notable files",
+    "Decide whether to build skill"
+  ],
+  "files": 11,
+  "status": "approved",
+  "approved_ts": "2026-02-24T17:04:48Z",
+  "notes": "Approved and implemented as skill."
+}
